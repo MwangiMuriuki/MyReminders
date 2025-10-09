@@ -57,7 +57,7 @@ struct HomeView: View {
             }
             .sheet(isPresented: $isAddReminderPresented) {
                 NavigationView {
-                    AddReminderView()
+                    AddReminderView(reminderLists: myRemindersList)
                 }
             }
             .toolbar {
